@@ -1,7 +1,5 @@
 # First crew dispatch and post-disaster electricity restoration
 
-Data and analysis code for *How travel assumptions affect the first crew dispatch and post-disaster electricity restoration*, by Yang Li and Liz Varga.
-
 The study compares the first jobs assigned to repair crews under three travel models. After fixing those first jobs, each model's recommendation is evaluated under common road conditions, with the remaining jobs reallocated and reordered. Service losses are measured in equivalent deficit minutes. Losing half of electricity service for two minutes counts as one equivalent minute.
 
 ## Reproduce the main results
